@@ -1,0 +1,8 @@
+.InfoBox{
+    text-align: center;
+}
+
+.cardContainer{
+    box-shadow: 0 0px 20px rgb(141, 139, 139);
+    border-radius: 10px;
+} 
